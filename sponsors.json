@@ -1,0 +1,206 @@
+{
+  "lastUpdated": "2026-04-06",
+  "sponsors": [
+    {
+      "id": "elevenlabs",
+      "company": "ElevenLabs",
+      "contact": {
+        "name": "",
+        "email": "",
+        "role": ""
+      },
+      "status": "active",
+      "deal": {
+        "amount": 20000,
+        "currency": "USD",
+        "paymentStatus": "paid",
+        "notes": "$20,000 cash + $11,550 in Scale Plan credits (35x) + $9,900 in Pro Plan credits (100x)"
+      },
+      "contract": {
+        "startDate": "2025-11-21",
+        "endDate": "2025-12-21"
+      },
+      "deliverablesIRL": [],
+      "deliverablesOnline": [
+        { "item": "25+ Creative Content pieces (music videos, spec ads, short films)", "deadline": "2025-12-15", "done": false },
+        { "item": "25+ Behind-The-Scenes content pieces", "deadline": "2025-12-15", "done": false },
+        { "item": "Social posts across IG, X, YouTube, LinkedIn, TikTok (all creators)", "deadline": "2025-12-15", "done": false },
+        { "item": "1x Online GenJam Session", "deadline": "2025-12-15", "done": false },
+        { "item": "1x Blast across WhatsApp, Discord, and Newsletter", "deadline": "2025-12-15", "done": false },
+        { "item": "Final exports uploaded to Google Drive Folder", "deadline": "2025-12-21", "done": false },
+        { "item": "Performance Report (reach, impressions, engagement, sentiment)", "deadline": "2025-12-21", "done": false },
+        { "item": "Creator Survey", "deadline": "2025-12-21", "done": false }
+      ],
+      "milestones": [
+        { "label": "Finalize scope, sign agreement, initiate wire", "date": "2025-11-21", "completed": false },
+        { "label": "Start outreach and onboard creators", "date": "2025-11-21", "completed": false },
+        { "label": "Content creation & posting period", "date": "2025-12-15", "completed": false },
+        { "label": "Performance report, survey, file uploads", "date": "2025-12-21", "completed": false },
+        { "label": "Debrief and discuss future collaboration", "date": "2026-01-13", "completed": false }
+      ],
+      "notes": "4-week video launch activation. 25-30 active creator participants. KPIs: 50+ content pieces, 750K+ impressions, 75K+ engagements, 85%+ positive sentiment. Exclusivity during activation period (no competing video gen platforms)."
+    },
+    {
+      "id": "flik",
+      "company": "Flik",
+      "contact": {
+        "name": "Brennan",
+        "email": "",
+        "role": ""
+      },
+      "status": "active",
+      "deal": {
+        "amount": 25000,
+        "currency": "USD",
+        "paymentStatus": "pending",
+        "notes": "GenJam LA event: $10,000 (50% on signing, 50% 14 days before event). Online activations: $15,000 ($5K/mo x 3 months, billed monthly in advance)."
+      },
+      "contract": {
+        "startDate": "2026-03-01",
+        "endDate": "2026-06-30"
+      },
+      "deliverablesIRL": [
+        { "item": "Custom GenJam LA launch event (60-80 attendees, 4hr experience)", "deadline": "", "done": false }
+      ],
+      "deliverablesOnline": [
+        { "item": "Substack Newsletter — dedicated sponsor section + custom copy (monthly)", "deadline": "", "done": false },
+        { "item": "GenTalks Podcast — mid-roll sponsor mention + show notes (monthly)", "deadline": "", "done": false },
+        { "item": "Instagram & LinkedIn — dedicated Flik post + story mentions (monthly)", "deadline": "", "done": false },
+        { "item": "Discord & WhatsApp — branded announcement + pinned resource (monthly)", "deadline": "", "done": false },
+        { "item": "RoboDojo — co-presented working session featuring Flik (monthly)", "deadline": "", "done": false },
+        { "item": "MC Website — partner logo + product listing", "deadline": "", "done": false },
+        { "item": "Post-campaign insights report (reach, engagement, feedback)", "deadline": "", "done": false }
+      ],
+      "milestones": [
+        { "label": "Contract signed + GenJam deposit (50%)", "date": "", "completed": false },
+        { "label": "Kickoff call — align on messaging + creative brief", "date": "", "completed": false },
+        { "label": "Online activations go live + event promotion begins", "date": "", "completed": false },
+        { "label": "Flik launch day — coordinated MC digital activation", "date": "", "completed": false },
+        { "label": "Custom GenJam event in LA (launch +2 weeks)", "date": "", "completed": false },
+        { "label": "Month 2-3 ongoing activations", "date": "", "completed": false },
+        { "label": "Post-campaign report", "date": "", "completed": false }
+      ],
+      "notes": "Flik is an agentic creative tool (like Cursor for content). Proposal sent: $25K total for LA GenJam ($10K) + 3-month online campaign ($15K). GenJam includes facilitation team (4+), custom creative challenges, photo/video docs, highlight reel, insights report. Online hits newsletter (12K subs, 45% open rate), GenTalks, IG/LinkedIn, Discord/WhatsApp, RoboDojo, website. NYC event discussed in call but not in proposal — possible expansion."
+    },
+    {
+      "id": "luma",
+      "company": "Luma",
+      "contact": {
+        "name": "",
+        "email": "",
+        "role": ""
+      },
+      "status": "active",
+      "deal": {
+        "amount": 26000,
+        "currency": "USD",
+        "paymentStatus": "pending",
+        "notes": "Part A: $6,000 (community events, $2K/mo). Part B: $20,000 (4 custom events, $5K each)."
+      },
+      "contract": {
+        "startDate": "2025-04-01",
+        "endDate": "2025-06-30"
+      },
+      "deliverablesIRL": [
+        { "item": "GenJam Community Event - LA (April)", "deadline": "2025-04-30", "done": false },
+        { "item": "GenJam Community Event - NYC (April)", "deadline": "2025-04-30", "done": false },
+        { "item": "GenJam Community Event - SF (April)", "deadline": "2025-04-30", "done": false },
+        { "item": "GenJam Community Event - LA (May)", "deadline": "2025-05-31", "done": false },
+        { "item": "GenJam Community Event - NYC (May)", "deadline": "2025-05-31", "done": false },
+        { "item": "GenJam Community Event - SF (May)", "deadline": "2025-05-31", "done": false },
+        { "item": "GenJam Community Event - LA (June)", "deadline": "2025-06-30", "done": false },
+        { "item": "GenJam Community Event - NYC (June)", "deadline": "2025-06-30", "done": false },
+        { "item": "GenJam Community Event - SF (June)", "deadline": "2025-06-30", "done": false },
+        { "item": "Custom GenJam: LA Film/Hollywood", "deadline": "2025-06-30", "done": false },
+        { "item": "Custom GenJam: SF API-focused", "deadline": "2025-06-30", "done": false },
+        { "item": "Custom GenJam: NYC Advertising/Marketing Agency", "deadline": "2025-05-31", "done": false },
+        { "item": "Custom GenJam: NYC Parsons Fashion-focused", "deadline": "2025-06-30", "done": false }
+      ],
+      "deliverablesOnline": [
+        { "item": "Digital promotion across Machine Cinema channels", "deadline": "2025-06-30", "done": false },
+        { "item": "Logo placement on all event promotional materials", "deadline": "2025-06-30", "done": false },
+        { "item": "Social media, newsletter, and registration page promotion", "deadline": "2025-06-30", "done": false },
+        { "item": "Post-event recaps featuring Luma", "deadline": "2025-06-30", "done": false },
+        { "item": "Photo and video documentation of each custom event", "deadline": "2025-06-30", "done": false },
+        { "item": "Detailed post-event reports with attendee metrics", "deadline": "2025-06-30", "done": false },
+        { "item": "Lead generation and contact sharing (custom events)", "deadline": "2025-06-30", "done": false }
+      ],
+      "milestones": [
+        { "label": "Contract signed", "date": "2025-04-01", "completed": false },
+        { "label": "Part A deposit ($3,000) paid", "date": "2025-04-01", "completed": false },
+        { "label": "Part B deposit ($10,000) paid", "date": "2025-04-01", "completed": false },
+        { "label": "Part A remaining ($3,000) due", "date": "2025-05-15", "completed": false },
+        { "label": "Part B remaining ($10,000) due (14 days before first custom event)", "date": "2025-05-15", "completed": false }
+      ],
+      "notes": "NYC Ad Agency GenJam is owed in May. 9 community events (3 cities x 3 months) + 4 custom industry-vertical events. ~500 new users expected across community events."
+    },
+    {
+      "id": "copysight",
+      "company": "Copysight",
+      "contact": {
+        "name": "Artem Petrov",
+        "email": "artem@copysight.ai",
+        "role": "Founder"
+      },
+      "status": "active",
+      "deal": {
+        "amount": 0,
+        "currency": "USD",
+        "paymentStatus": "pending",
+        "notes": "3 options proposed: A) Product access only (trade, no cash). B) $500/mo + product (3mo). C) $1,000/mo + product (6mo). Currently operating as Option A (product-for-distribution). Copysight provides free promo codes for MC community."
+      },
+      "contract": {
+        "startDate": "2025-02-01",
+        "endDate": ""
+      },
+      "deliverablesIRL": [
+        { "item": "Live Robo Dojo at Lighthouse studio (copyright/IP educational session)", "deadline": "2025-04-14", "done": false }
+      ],
+      "deliverablesOnline": [
+        { "item": "Newsletter — logo + mention (frequency depends on option)", "deadline": "", "done": false },
+        { "item": "WhatsApp — community posts with Copysight mentions", "deadline": "", "done": false },
+        { "item": "GenTalks / Events — logo + verbal mention", "deadline": "", "done": false },
+        { "item": "MC Website — partner logo + description", "deadline": "", "done": false },
+        { "item": "Promo code / referral link distribution to MC community", "deadline": "", "done": false }
+      ],
+      "milestones": [
+        { "label": "Pick option and agree on terms", "date": "2025-02-01", "completed": false },
+        { "label": "Promo code / referral link live", "date": "2025-03-01", "completed": false },
+        { "label": "First newsletter + WhatsApp mentions", "date": "2025-03-01", "completed": false },
+        { "label": "Prep meeting with Fred + Artem at Lighthouse (Tue 2:30pm)", "date": "2025-04-08", "completed": false },
+        { "label": "Live Robo Dojo at Lighthouse", "date": "2025-04-14", "completed": false }
+      ],
+      "notes": "Partnership focused on creator IP/copyright education. MC reach: 11K Luma members, 12K newsletter subs, 2K WhatsApp, 150+ workshops. Robo Dojo at Lighthouse — discussion format with Fred co-hosting. Covers copyright of AI-assisted work, IP infringement examples, public domain. Copysight also doing co-marketing with OpenArt. Interested in exploring influencer/UGC channel with MC. Option B/C add RoboDojo recorded session, editorial content, QR code signups at events."
+    },
+    {
+      "id": "gmi",
+      "company": "GMI",
+      "contact": {
+        "name": "",
+        "email": "",
+        "role": ""
+      },
+      "status": "active",
+      "deal": {
+        "amount": 5000,
+        "currency": "USD",
+        "paymentStatus": "paid"
+      },
+      "contract": {
+        "startDate": "",
+        "endDate": ""
+      },
+      "deliverablesIRL": [
+        { "item": "SXSW event", "deadline": "", "done": true }
+      ],
+      "deliverablesOnline": [
+        { "item": "Social media post", "deadline": "", "done": false }
+      ],
+      "milestones": [
+        { "label": "SXSW event completed", "date": "", "completed": true },
+        { "label": "Social post published", "date": "", "completed": false }
+      ],
+      "notes": "Still owe 1 social post. SXSW event is done."
+    }
+  ]
+}

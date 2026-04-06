@@ -1,0 +1,11 @@
+# Source proposals and transcripts (sensitive)
+*.rtf
+*.docx
+*.txt
+Meet *.json
+
+# Claude config
+.claude/
+
+# OS files
+.DS_Store
